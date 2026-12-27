@@ -1,15 +1,15 @@
-"""Hire me, hallucinations only pre-coffee."""
+"""A houseplant explains its dramatic exit."""
 
 import os
 
-PITCH = 'Hire me: I debug prompts, meet deadlines, and only hallucinate before coffee, never in production.'
+LINE = "I didn't die from neglect; I faked it after the third week of being watered with leftover coffee and motivational speeches."
 
 
-def deliver():
+def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(PITCH + "\n")
+        fh.write(LINE + "\n")
 
 
 if __name__ == "__main__":
-    deliver()
+    main()
