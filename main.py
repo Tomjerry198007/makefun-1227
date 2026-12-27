@@ -1,15 +1,15 @@
-"""The morning lie, told before coffee."""
+"""Typing dots that needed space."""
 
 import os
 
-TEXT = "I'll just check my phone for five minutes, then become the kind of person who meal-preps, answers emails, and knows where his keys are."
+ENTRY = "Those three dots typed 'we need to talk,' then vanished like they were the ones who needed space."
 
 
-def run():
+def emit():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(TEXT + "\n")
+        fh.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
-    run()
+    emit()
