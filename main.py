@@ -1,15 +1,15 @@
-"""Typing dots that needed space."""
+"""My dreams file for unemployment at dawn."""
 
 import os
 
-ENTRY = "Those three dots typed 'we need to talk,' then vanished like they were the ones who needed space."
+WORDS = "You don't wake me up, you just announce the exact moment my dreams file for unemployment."
 
 
-def emit():
+def write_entry():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY + "\n")
+        fh.write(WORDS + "\n")
 
 
 if __name__ == "__main__":
-    emit()
+    write_entry()
